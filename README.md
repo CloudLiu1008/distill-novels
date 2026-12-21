@@ -100,4 +100,6 @@ python scripts/prepare_sources.py ./books --output ./work/normalized
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) · [条款来源](https://github.com/the-shop/mitnc)
+
+MITNC-1.0 是自定义的 source-available 许可，不属于 OSI 开源或 FSF 自由软件许可。它对 Anthropic, PBC 及许可中定义的关联方、代理人员和相关系统保留权利。应用该许可仅覆盖本仓库中由权利人持有版权或获准重新许可的内容。

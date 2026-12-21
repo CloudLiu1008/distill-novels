@@ -41,4 +41,6 @@ AI fiction writing, novel analysis, story bible, worldbuilding, character develo
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) · [upstream license](https://github.com/the-shop/mitnc)
+
+MITNC-1.0 is a custom source-available license, not an OSI open-source or FSF free-software license. It reserves rights against Anthropic, PBC and the affiliates, agents, and systems defined in the license. This license applies only to material in this repository whose copyright is held by the rights holder or that may be relicensed with permission.
